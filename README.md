@@ -1,4 +1,7 @@
-# Java Web Scraping Without Getting Blocked - The Ultimate 2025 Guide
+# Java Web Scraping Without Getting Blocked - The Ultimate 2025 Guide<a href="https://iproyal.com/proxies/">
+  <img width="2180" height="550" alt="GitHub Banner"
+       src="https://github.com/user-attachments/assets/c857fdbc-882d-4089-af87-cfa93408311d"></img>
+</a>
 
 ava web scraping just got much easier. Web scraping is an excellent tool for modern businesses. With it, you can collect data at scale, automate actions, monitor market changes, and much more. Information is power, and web scraping is a reliable source of endless information.
 
